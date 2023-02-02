@@ -1,2 +1,2 @@
 # Meeting 1:
-## (2/1/2023 - Wednesday @5:30PM)
+## (2/3/2023 - Friday @5:30PM in Library)
