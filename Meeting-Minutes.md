@@ -2,8 +2,6 @@
 ## (2/3/2023 - Friday @5:30PM in Union)
 
 
-***
-
 
 ### **Brief Summary**
 
