@@ -34,3 +34,8 @@ Austin:
 Kennedy:
 
 Trey:
+
+
+***
+
+### **End of Meetings Notes:**
