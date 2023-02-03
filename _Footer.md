@@ -1,1 +1,1 @@
-h
+This is a generic footer. Hello!
