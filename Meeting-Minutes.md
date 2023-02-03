@@ -4,8 +4,13 @@
 We discussed the project as a whole and divided up tasks.
 
 **Tasks:**
+
 Ander:
+
 Ehren:
+
 Austin:
+
 Kennedy:
+
 Trey:
