@@ -23,17 +23,21 @@ We discussed the project as a whole and divided up tasks.
 
 ###  **Tasks:**
 
-Ander:
+Ander: Seller User Story #1, GitHub stuff, SRS 3
 
-Ehren:
+Ehren: Completing SRS 1, Admin User Story
 
-Austin:
+Austin: Buyer User Story #1, SRS 2
 
-Kennedy:
+Kennedy: Buyer User Story #2, SRS 2, Naming the site
 
-Trey:
+Trey: Seller User Story #2, SRS 3
 
 
 ***
 
 ### **End of Meetings Notes:**
+1. We're gonna make a E-Commerce site based off of selling/buying shoes
+2. We will be using a MySQL database for storing info about the shoes, and programming in C++
+3. Assigned User Stories and Tasks
+4. SRS 4 will be left to whoever gets done and wants to work on it.
