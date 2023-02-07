@@ -5,7 +5,7 @@
 
 ### **Brief Summary**
 
-We discussed the project as a whole, weekly meetings, and divided up tasks.
+We discussed the project as a whole and divided up tasks.
 
 
 ***
