@@ -69,9 +69,9 @@ We discussed user stories, GitHub requirements, and formatting of document.
 
 Ander: GitHub stuff, SRS 3
 
-Ehren: Completing SRS 1, Table of Contents
+Ehren: Completing SRS 1 & partial of 4, Table of Contents
 
-Austin: SRS 2 & SRS 4
+Austin: SRS 2
 
 Kennedy: GitHub stuff, SRS 2
 
