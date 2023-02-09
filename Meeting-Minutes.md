@@ -67,15 +67,15 @@ We discussed user stories, GitHub requirements, and formatting of document.
 
 ###  **Tasks:**
 
-Ander: GitHub stuff, SRS 3
+Ander: GitHub stuff, SRS 3, User Stories
 
-Ehren: Completing SRS 1 & partial of 4, Table of Contents
+Ehren: Completing SRS 1 & partial of 4, Table of Contents, User Stories
 
-Austin: SRS 2
+Austin: SRS 2, User Stories
 
-Kennedy: GitHub stuff, SRS 2
+Kennedy: GitHub stuff, SRS 2, User Stories, Table of Contents
 
-Trey: SRS 3
+Trey: SRS 3, User Stories
 
 
 ***
