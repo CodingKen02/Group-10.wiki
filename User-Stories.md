@@ -1,4 +1,5 @@
 # User Story #2:
+## Buyer: Search
 
 As a buyer, I want to filter through different shoes so I can find the perfect pair for me.
 
