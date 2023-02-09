@@ -41,3 +41,48 @@ Trey: Seller User Story #2, SRS 3
 2. We will be using a MySQL database for storing info about the shoes, and programming in C++
 3. Assigned User Stories and Tasks
 4. SRS 4 will be left to whoever gets done and wants to work on it.
+
+# Meeting 2:
+## (2/8/2023 - Wednesday @5:30PM on Voice Call/Discord)
+
+
+
+### **Brief Summary**
+
+We discussed user stories, GitHub requirements, and formatting of document.
+
+
+***
+
+
+
+### **Goals for the Meeting**
+
+1. Get everyone on board of what the TA has discussed during lab within our meeting.
+2. Understand how user stories should be formatted as well as the entire document.
+3. Handle the requirements for GitHub that everyone should contribute to. Will have to communicate through Discord for guidance.
+
+***
+
+
+###  **Tasks:**
+
+Ander: GitHub stuff, SRS 3
+
+Ehren: Completing SRS 1, Table of Contents
+
+Austin: SRS 2 & SRS 4
+
+Kennedy: GitHub stuff, SRS 2
+
+Trey: SRS 3
+
+
+***
+
+### **End of Meetings Notes:**
+1. Sellers are resellers not retailers, so individuals like me and you.
+2. We established we are using Python & JavaScript instead of C++.
+3. Finish any parts of the document as whole and reread information.
+4. GitHub requirements need to be accomplished.
+5. Submit SRS as a PDF by 11:59PM on Friday, Feb 10th.
