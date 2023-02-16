@@ -86,3 +86,33 @@ Trey: SRS 3, User Stories
 3. Finish any parts of the document as whole and reread information.
 4. GitHub requirements need to be accomplished.
 5. Submit SRS as a PDF by 11:59PM on Friday, Feb 10th.
+
+# Meeting 3:
+## (2/15/2023 - Wednesday @5:30PM on Voice Call/Discord)
+
+
+
+### **Brief Summary**
+
+We discussed splitting user stories for diagrams, GitHub requirements, and Sprint 3 introduction.
+
+
+
+
+
+###  **Tasks:**
+
+Ander: 
+
+Ehren: 
+
+Austin: 
+
+Kennedy: 
+
+Trey: 
+
+
+***
+
+
