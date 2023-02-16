@@ -94,25 +94,40 @@ Trey: SRS 3, User Stories
 
 ### **Brief Summary**
 
-We discussed splitting user stories for diagrams, GitHub requirements, and Sprint 3 introduction.
-
-
-
-
-
-###  **Tasks:**
-
-Ander: 
-
-Ehren: 
-
-Austin: 
-
-Kennedy: 
-
-Trey: 
+We discussed splitting up the user stories, what was announced in lab, and brief deadlines for Sprint 2 and 3.
 
 
 ***
 
 
+
+### **Goals for the Meeting**
+
+1. Assign user stories by a first come, first served basis for the diagrams.
+2. Determine what diagram site to use and fill in lab announcements for those who missed for valentines.
+3. Talk a little about Sprint 2 and 3 requirements and deadlines.
+
+***
+
+
+###  **Tasks:**
+
+Ander: Login, Selling, Github Reqs/README, Add. Diagrams
+
+Ehren: Admin Backlog, Admin Ban, Add. Diagrams
+
+Austin: Buying, Searching, Add. Diagrams
+
+Kennedy: Deleting Account, Admin Delete, Logout, Github Reqs/README, Add. Diagrams
+
+Trey: Profile Customization, Return, Add. Diagrams
+
+
+***
+
+### **End of Meetings Notes:**
+1. We're going to use draw.io (https://app.diagrams.net/) for the creation of UML Diagrams and so on.
+2. We split the user stories so each person will have 2 unique stories to work with for UML State/Activity and Sequence Diagrams.
+3. We will work on the additional diagrams together or allow one another to accomplish the task.
+4. We plan to get these done soon so we can discuss Sprint 3 and make sure the requirements are met by March 3rd.
+5. Need issues to be assigned to each person (possible pull requests, updates to readme, milestones marked, etc. in spreadsheet)...
