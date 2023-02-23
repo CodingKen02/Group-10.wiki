@@ -131,3 +131,47 @@ Trey: Profile Customization, Return, Add. Diagrams
 3. We will work on the additional diagrams together or allow one another to accomplish the task.
 4. We plan to get these done soon so we can discuss Sprint 3 and make sure the requirements are met by March 3rd.
 5. Need issues to be assigned to each person (possible pull requests, updates to readme, milestones marked, etc. in spreadsheet)...
+
+# Meeting 4:
+## (2/22/2023 - Wednesday @5:30PM on Voice Call/Discord)
+
+
+
+### **Brief Summary**
+
+We established use case vs UML diagrams and checked on another.
+
+
+***
+
+
+
+### **Goals for the Meeting**
+
+1. Establish use case vs UML diagrams (use cases are user types; UML sequence/activity/state diagrams are user stories).
+2. Looking over any kind of diagram done by teammate.
+3. Mental checkup ;)
+
+***
+
+
+###  **Tasks:**
+
+Ander: Login, Selling, Github Reqs/README, Use Case - Seller, (Any Additional Diagrams)
+
+Ehren: Admin Backlog, Admin Ban, (Any Additional Diagrams)
+
+Austin: Buying, Searching, (Any Additional Diagrams)
+
+Kennedy: Deleting Account, Admin Delete, Logout, Github Reqs/README, (Any Additional Diagrams)
+
+Trey: Profile Customization, Return, (Any Additional Diagrams)
+
+
+***
+
+### **End of Meetings Notes:**
+1. draw.io (https://app.diagrams.net/) for the creation of UML Diagrams and (https://www.lucidchart.com/pages/what-is-UML-unified-modeling-language) for some guidance.
+2. We established user types vs user stories and that we split them up.
+3. We prioritized to have requirement modeling diagrams done before lab on Tuesday (2/28).
+4. Need issues to be assigned to each person... currently class diagram and use cases.
