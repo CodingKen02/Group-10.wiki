@@ -63,6 +63,8 @@
 ## Admin Backlog -
 
 ## Admin Delete -
+![Admin Delete UML Activity Diagram drawio](https://user-images.githubusercontent.com/71536021/220956572-2f5e5bf9-0ed1-41cb-a2be-8abb11d371c6.png)
+
 
 ## Login -
 
