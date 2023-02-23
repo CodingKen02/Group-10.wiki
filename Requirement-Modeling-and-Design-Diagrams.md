@@ -82,4 +82,4 @@
 
 # Architectural Design Diagram:
 
-# Component-level Design Diagram:
+# Component-level Design Diagram(s):
