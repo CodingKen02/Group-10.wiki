@@ -79,3 +79,7 @@
 ## Profile Customization -
 
 ## Return -
+
+# Architectural Design Diagram:
+
+# Component-level Design Diagram:
