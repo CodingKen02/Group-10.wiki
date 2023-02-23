@@ -79,6 +79,8 @@
 ## Selling -
 
 ## Searching -
+![Search Activity Diagram drawio](https://user-images.githubusercontent.com/116965098/221006745-224e86cb-f3af-4f66-8d9f-5b9cb2815eb0.png)
+
 
 ## Buying -
 
