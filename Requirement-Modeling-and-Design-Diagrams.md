@@ -69,8 +69,12 @@
 ## Login -
 
 ## Logout -
+![Logout UML Activity Diagram drawio](https://user-images.githubusercontent.com/71536021/220956740-15a3a228-5b2e-4873-9f1b-96282968045f.png)
+
 
 ## Delete Account -
+![Delete Account UML Activity Diagram drawio](https://user-images.githubusercontent.com/71536021/220956811-dbe7113e-c853-4f4d-9fb1-65770dbb7653.png)
+
 
 ## Selling -
 
