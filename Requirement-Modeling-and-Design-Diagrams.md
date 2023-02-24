@@ -39,6 +39,8 @@
 ## Admin Backlog -
 
 ## Admin Delete -
+![Admin Delete UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/221119146-d6d188da-c683-424a-aeb1-477c8220e2f3.png)
+
 
 ## Login -
 
