@@ -85,6 +85,7 @@
 
 
 ## Buying -
+![Buying Activity Diagram drawio](https://user-images.githubusercontent.com/116965098/221373038-9f0aaac5-133f-4e40-8bab-5fba08d72694.png)
 
 ## Profile Customization -
 
