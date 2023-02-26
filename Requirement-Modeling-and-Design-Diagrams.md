@@ -28,6 +28,7 @@
 ![Searching Sequence Diagram drawio](https://user-images.githubusercontent.com/116965098/221426863-83baab51-8137-4f58-a2ac-cecb201f00a8.png)
 
 ## Buying -
+![Buying Sequence Diagram drawio](https://user-images.githubusercontent.com/116965098/221439410-e6109422-3bd1-44fc-a007-4039529fc8ed.png)
 
 ## Profile Customization -
 
