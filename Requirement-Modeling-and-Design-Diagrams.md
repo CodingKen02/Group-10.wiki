@@ -25,6 +25,7 @@
 ## Selling -
 
 ## Searching -
+![Searching Sequence Diagram drawio](https://user-images.githubusercontent.com/116965098/221426863-83baab51-8137-4f58-a2ac-cecb201f00a8.png)
 
 ## Buying -
 
