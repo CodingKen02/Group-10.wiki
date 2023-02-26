@@ -49,6 +49,8 @@
 ## Login -
 
 ## Logout -
+![Logout UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/221440883-6ed7fb2e-f1bb-4f5e-b6b7-8ed90edce645.png)
+
 
 ## Delete Account -
 ![Delete Account UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/221439061-f68c66aa-62ac-44a3-a535-928704aac98b.png)
