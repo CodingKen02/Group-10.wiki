@@ -53,6 +53,7 @@
 ## Searching -
 
 ## Buying -
+![Buying State Diagram drawio](https://user-images.githubusercontent.com/116965098/221388826-96e52458-54a4-4c10-a8b6-04cfc5a00f6b.png)
 
 ## Profile Customization -
 
