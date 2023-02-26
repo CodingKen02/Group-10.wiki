@@ -51,6 +51,7 @@
 ## Selling -
 
 ## Searching -
+![Searching State Diagram drawio](https://user-images.githubusercontent.com/116965098/221419374-62b32eff-76f9-4184-a3af-efed2fc5396d.png)
 
 ## Buying -
 ![Buying State Diagram drawio](https://user-images.githubusercontent.com/116965098/221388826-96e52458-54a4-4c10-a8b6-04cfc5a00f6b.png)
