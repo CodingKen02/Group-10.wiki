@@ -17,12 +17,18 @@
 ## Admin Backlog -
 
 ## Admin Delete -
+![Admin Delete UML Sequence Diagram drawio](https://user-images.githubusercontent.com/71536021/221655391-f4cd8f70-781d-41e4-82c3-8e6c2048665f.png)
+
 
 ## Login -
 
 ## Logout -
+![Logout UML Sequence Diagram drawio](https://user-images.githubusercontent.com/71536021/221655419-a1bc00d1-e2e0-425d-ac83-91e2c221c293.png)
+
 
 ## Delete Account -
+![Delete Account UML Sequence Diagram drawio](https://user-images.githubusercontent.com/71536021/221655467-25283dff-4dd6-439b-af7b-1e327e31cf08.png)
+
 
 ## Selling -
 
