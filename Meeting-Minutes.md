@@ -175,3 +175,48 @@ Trey: Profile Customization, Return, (Any Additional Diagrams)
 2. We established user types vs user stories and that we split them up.
 3. We prioritized to have requirement modeling diagrams done before lab on Tuesday (2/28).
 4. Need issues to be assigned to each person... currently class diagram and use cases.
+
+# Meeting 5:
+## (3/1/2023 - Wednesday @5:30PM via Discord Chat)
+
+
+
+### **Brief Summary**
+
+We discussed what changes needed to be done for our diagrams and GitHub. 
+
+
+***
+
+
+
+### **Goals for the Meeting**
+
+1. Discuss notes about diagrams
+2. What additional diagrams are there to do
+3. Assign yourself to issues or close them with issue numbers (PNG file of diagram in Wiki Page)
+
+***
+
+
+###  **UPDATED Tasks:**
+
+Ander: Login, Selling, Github Reqs/README, Use Case - Seller, (Any Additional Diagrams)
+
+Ehren: Admin Backlog, Admin Ban, Use Case - Admin, (Any Additional Diagrams)
+
+Austin: Buying, Searching, Use Case - Buyer, (Any Additional Diagrams)
+
+Kennedy: Deleting Account, Admin Delete, Logout, Github Reqs/README, (Any Additional Diagrams)
+
+Trey: Profile Customization, Return, (Any Additional Diagrams)
+
+
+***
+
+### **End of Meetings Notes:**
+1. Interface and Database only on Sequence Diagrams, instead of page titles and functions as headers
+2. Processing time for rectangles; idling for dashed lines (sequence)
+3. Beginning Login states for events that you have to be logged in to continue those actions
+4. Ask Austin for more help/notes since he discussed with TA
+5. Fix our diagrams, assign issues, and reorganize GitHub pages, next meeting will be overall diagrams to hopefully work on together
