@@ -1,7 +1,7 @@
 ## Admin Ban:
 
 ## Admin Backlog:
-![Activity_Diagram_Admin_Backlog](https://user-images.githubusercontent.com/55257097/223216929-a19704d7-ccc8-4840-b5d4-ce189a6498ac.PNG)
+![State_Diagram_Admin_Backlog](https://user-images.githubusercontent.com/55257097/223217162-5b466a84-154c-42b9-a838-c450bf97f346.PNG)
 
 ## Admin Delete:
 ![Admin Delete UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/221119146-d6d188da-c683-424a-aeb1-477c8220e2f3.png)
