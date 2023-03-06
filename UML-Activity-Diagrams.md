@@ -1,4 +1,5 @@
 ## Admin Ban:
+![Activity_Diagram_Admin_Ban](https://user-images.githubusercontent.com/55257097/223208099-324572bd-b1f0-4379-b122-5d51c5864b37.PNG)
 
 ## Admin Backlog:
 
