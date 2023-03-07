@@ -1,6 +1,8 @@
 ## Admin Ban:
+![Sequence_Diagram_Admin_Ban](https://user-images.githubusercontent.com/55257097/223318543-8d8098db-662d-436b-8ab1-ffa09ea066c0.PNG)
 
 ## Admin Backlog:
+![Sequence_Diagram_Admin_Backlog](https://user-images.githubusercontent.com/55257097/223323772-b30d19c0-73a4-4a74-860a-a99884573f46.PNG)
 
 ## Admin Delete:
 ![Admin Delete UML Sequence Diagram drawio](https://user-images.githubusercontent.com/71536021/221655391-f4cd8f70-781d-41e4-82c3-8e6c2048665f.png)
