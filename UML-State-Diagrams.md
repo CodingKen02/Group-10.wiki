@@ -5,18 +5,15 @@
 ![State_Diagram_Admin_Backlog](https://user-images.githubusercontent.com/55257097/223217162-5b466a84-154c-42b9-a838-c450bf97f346.PNG)
 
 ## Admin Delete:
-![Admin Delete UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/221119146-d6d188da-c683-424a-aeb1-477c8220e2f3.png)
-
+![Admin Delete UML State Diagram](https://user-images.githubusercontent.com/71536021/223769576-06acafd7-1346-4b37-a3a3-bac378b24480.jpg)
 
 ## Login:
 
 ## Logout:
-![Logout UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/221440883-6ed7fb2e-f1bb-4f5e-b6b7-8ed90edce645.png)
-
+![Logout UML State Diagram](https://user-images.githubusercontent.com/71536021/223769671-4be99e79-8508-4c44-b919-7c7a930ba23c.jpg)
 
 ## Delete Account:
-![Delete Account UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/221439061-f68c66aa-62ac-44a3-a535-928704aac98b.png)
-
+![Delete Account UML State Diagram](https://user-images.githubusercontent.com/71536021/223769717-080bd290-d9db-4bd0-98e1-8f1804269ac9.jpg)
 
 ## Selling:
 
