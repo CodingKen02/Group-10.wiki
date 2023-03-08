@@ -5,7 +5,7 @@
 ![Sequence_Diagram_Admin_Backlog](https://user-images.githubusercontent.com/55257097/223323772-b30d19c0-73a4-4a74-860a-a99884573f46.PNG)
 
 ## Admin Delete:
-![Admin Delete UML Sequence Diagram 2](https://user-images.githubusercontent.com/71536021/223766297-30189675-103e-499b-9906-9d6b64d36a2b.jpg)
+![Admin Delete UML Sequence Diagram 2](https://user-images.githubusercontent.com/71536021/223767385-8e0300b4-3460-4a1c-bacb-b1689a2dde50.jpg)
 
 ## Login:
 
