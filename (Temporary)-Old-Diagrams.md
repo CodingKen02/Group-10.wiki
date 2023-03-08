@@ -1,4 +1,4 @@
-# _This temporary wiki page is to allow the team to compare old and new diagrams to see if changes were made correctly..._
+_This temporary wiki page is to allow the team to compare old and new diagrams to see if changes were made correctly..._
 
 ## UML SEQUENCE Diagrams:
 * **Admin Delete -**
