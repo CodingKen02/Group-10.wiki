@@ -5,18 +5,15 @@
 ![Sequence_Diagram_Admin_Backlog](https://user-images.githubusercontent.com/55257097/223323772-b30d19c0-73a4-4a74-860a-a99884573f46.PNG)
 
 ## Admin Delete:
-![Admin Delete UML Sequence Diagram drawio](https://user-images.githubusercontent.com/71536021/221655391-f4cd8f70-781d-41e4-82c3-8e6c2048665f.png)
-
+![Admin Delete UML Sequence Diagram 2](https://user-images.githubusercontent.com/71536021/223766297-30189675-103e-499b-9906-9d6b64d36a2b.jpg)
 
 ## Login:
 
 ## Logout:
-![Logout UML Sequence Diagram drawio](https://user-images.githubusercontent.com/71536021/221655419-a1bc00d1-e2e0-425d-ac83-91e2c221c293.png)
-
+![Logout UML Sequence Diagram](https://user-images.githubusercontent.com/71536021/223766406-07d18ee4-0548-4ad1-b64e-e370ba3fb797.jpg)
 
 ## Delete Account:
-![Delete Account UML Sequence Diagram drawio](https://user-images.githubusercontent.com/71536021/221655467-25283dff-4dd6-439b-af7b-1e327e31cf08.png)
-
+![Delete Account UML Sequence Diagram Fix](https://user-images.githubusercontent.com/71536021/223766461-6044a962-3303-4844-9fa8-99cb07157225.jpg)
 
 ## Selling:
 
