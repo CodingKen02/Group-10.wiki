@@ -7,18 +7,15 @@
 
 
 ## Admin Delete:
-![Admin Delete UML Activity Diagram drawio](https://user-images.githubusercontent.com/71536021/220956572-2f5e5bf9-0ed1-41cb-a2be-8abb11d371c6.png)
-
+![Admin Delete UML Activity Diagram](https://user-images.githubusercontent.com/71536021/223770221-4b187730-c140-42f7-bc03-044236ccf176.jpg)
 
 ## Login:
 
 ## Logout:
-![Logout UML Activity Diagram drawio](https://user-images.githubusercontent.com/71536021/220956740-15a3a228-5b2e-4873-9f1b-96282968045f.png)
-
+![Logout UML Activity Diagram](https://user-images.githubusercontent.com/71536021/223770324-741e88f2-7f86-40a8-89f4-f4836699aff3.jpg)
 
 ## Delete Account:
-![Delete Account UML Activity Diagram drawio](https://user-images.githubusercontent.com/71536021/220956811-dbe7113e-c853-4f4d-9fb1-65770dbb7653.png)
-
+![Delete Account UML Activity Diagram](https://user-images.githubusercontent.com/71536021/223770374-1a363688-d5c6-4f54-836c-0c48d4a466bb.jpg)
 
 ## Selling:
 
