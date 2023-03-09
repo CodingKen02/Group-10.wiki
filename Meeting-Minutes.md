@@ -220,3 +220,46 @@ Trey: Profile Customization, Return, (Any Additional Diagrams)
 3. Beginning Login states for events that you have to be logged in to continue those actions
 4. Ask Austin for more help/notes since he discussed with TA
 5. Fix our diagrams, assign issues, and reorganize GitHub pages, next meeting will be overall diagrams to hopefully work on together
+
+# Meeting 6:
+## (3/8/2023 - Wednesday @11AM in Butler 102)
+
+
+
+### **Brief Summary**
+
+We met with the professor to review our diagrams and user stories. Then met as a team for any updates.
+
+
+***
+
+
+
+### **Goals for the Meeting**
+
+1. Take notes from what the professor has discussed
+2. Display diagrams for review
+3. After professor review, meet up to discuss anything else and updates
+
+***
+
+
+###  **UPDATED Tasks:**
+
+Ander: Login, Selling, Github Reqs/README, Use Case - Seller, (Any Additional Diagrams)
+
+Ehren: Admin Backlog, Admin Ban, Use Case - Admin, Architectural Design Diagram
+
+Austin: Buying, Searching, Use Case - Buyer, (Any Additional Diagrams)
+
+Kennedy: Delete Account, Admin Delete, Logout, Github Reqs/README, UML Class Diagram
+
+Trey: Profile Customization, Return, (Any Additional Diagrams)
+
+
+***
+
+### **End of Meetings Notes:**
+1. Split up remaining diagrams
+2. Discuss with TA if diagrams are accurately laid out
+3. If deadline is extended, work on them during spring break. If not, do Thursday night please.
