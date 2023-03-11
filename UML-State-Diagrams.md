@@ -10,10 +10,10 @@
 ## Login:
 
 ## Logout:
-![Logout UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/224514732-d40f93b3-8c38-421b-bf4a-b66e1b209802.png)
+![Logout UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/224515201-aba80158-a459-4bda-9c95-ec922450cebf.png)
 
 ## Delete Account:
-![Delete Account UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/224514966-37027c1b-5cba-4aae-81ff-ded7c5a7226c.png)
+![Delete Account UML State Diagram drawio](https://user-images.githubusercontent.com/71536021/224515209-a1467496-e2b4-4576-9807-8614a0a34ffb.png)
 
 ## Selling:
 
