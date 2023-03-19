@@ -18,7 +18,8 @@
 ## Selling:
 
 ## Searching:
-![Searching Sequence Diagram drawio](https://user-images.githubusercontent.com/116965098/221426863-83baab51-8137-4f58-a2ac-cecb201f00a8.png)
+![Searching Sequence Diagram drawio (1)](https://user-images.githubusercontent.com/116965098/226159084-4199bda2-6f4d-4289-9ff8-214083d6f477.png)
+
 
 ## Buying:
 ![Buying Sequence Diagram drawio](https://user-images.githubusercontent.com/116965098/221439410-e6109422-3bd1-44fc-a007-4039529fc8ed.png)
