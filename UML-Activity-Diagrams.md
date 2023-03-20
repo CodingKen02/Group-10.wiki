@@ -20,8 +20,7 @@
 ## Selling:
 
 ## Searching:
-![Search Activity Diagram drawio](https://user-images.githubusercontent.com/116965098/221006745-224e86cb-f3af-4f66-8d9f-5b9cb2815eb0.png)
-
+![Search Activity Diagram drawio (1)](https://user-images.githubusercontent.com/116965098/226407352-495b97ab-e090-408b-bbd4-7df793e35638.png)
 
 ## Buying:
 ![Buying Activity Diagram drawio](https://user-images.githubusercontent.com/116965098/226269069-25a92eab-8e43-4fbc-9fb7-b796a43d639c.png)
