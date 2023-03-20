@@ -21,7 +21,7 @@
 ![Searching State Diagram drawio](https://user-images.githubusercontent.com/116965098/226255145-8e4798f3-816c-4386-9c53-bfa062557a24.png)
 
 ## Buying:
-![Buying State Diagram drawio](https://user-images.githubusercontent.com/116965098/221388826-96e52458-54a4-4c10-a8b6-04cfc5a00f6b.png)
+![Buying State Diagram Updated drawio](https://user-images.githubusercontent.com/116965098/226255580-d2918060-da59-4718-a3ec-d5f8bc1831e2.png)
 
 ## Profile Customization:
 
