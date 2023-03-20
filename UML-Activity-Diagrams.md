@@ -24,7 +24,8 @@
 
 
 ## Buying:
-![Buying Activity Diagram drawio](https://user-images.githubusercontent.com/116965098/221373038-9f0aaac5-133f-4e40-8bab-5fba08d72694.png)
+![Buying Activity Diagram drawio](https://user-images.githubusercontent.com/116965098/226269069-25a92eab-8e43-4fbc-9fb7-b796a43d639c.png)
+
 
 ## Profile Customization:
 
