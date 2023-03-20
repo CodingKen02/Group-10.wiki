@@ -263,3 +263,6 @@ Trey: Profile Customization, Return, (Any Additional Diagrams)
 1. Split up remaining diagrams
 2. Discuss with TA if diagrams are accurately laid out
 3. If deadline is extended, work on them during spring break. If not, do Thursday night please.
+
+# Meeting 7:
+## (3/15/2023 - Didn't meet due to break, but agreed to finish our work early after extension was released)
