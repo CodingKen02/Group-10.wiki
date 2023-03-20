@@ -3,7 +3,7 @@
 
 
 ## Buyer:
-![User Case Diagram drawio](https://user-images.githubusercontent.com/116965098/225385258-a5717331-f604-4e29-9bfb-1b8a4bae63e1.png)
+![User Case Diagram drawio](https://user-images.githubusercontent.com/116965098/226240297-c3119888-0d37-4d95-b432-472d6a62bc21.png)
 
 
 ## Admin:
