@@ -8,6 +8,7 @@
 ![FIXX Admin Delete UML Sequence Diagram 2](https://user-images.githubusercontent.com/71536021/226429540-d38a9367-abe6-45a8-b7d3-be937db324eb.jpg)
 
 ## Login:
+![Login Sequence drawio](https://user-images.githubusercontent.com/94035704/226503316-80a0a1cf-3ecb-405a-a437-255394be1f59.png)
 
 ## Logout:
 ![FIXX Logout UML Sequence Diagram](https://user-images.githubusercontent.com/71536021/226429560-5d9a26e6-5862-4d0e-b1de-d29ce03cac10.jpg)
@@ -16,6 +17,7 @@
 ![FIXX Delete Account UML Sequence Diagram Fix](https://user-images.githubusercontent.com/71536021/226429578-a4f8d9f1-a476-479f-bf58-8c610ee8b901.jpg)
 
 ## Selling:
+![Selling Sequence drawio](https://user-images.githubusercontent.com/94035704/226503328-39c334d1-bf92-4c3a-9547-9bdbb4738d3b.png)
 
 ## Searching:
 ![Searching Sequence Diagram drawio (1)](https://user-images.githubusercontent.com/116965098/226159084-4199bda2-6f4d-4289-9ff8-214083d6f477.png)
