@@ -27,5 +27,7 @@
 ![Buying State Diagram Updated drawio (1)](https://user-images.githubusercontent.com/116965098/226510682-26643149-9576-4cb6-a44d-41bdeefb7e3e.png)
 
 ## Profile Customization:
+Group member did not make the deadline. 
 
 ## Return:
+Group member did not make the deadline. 
