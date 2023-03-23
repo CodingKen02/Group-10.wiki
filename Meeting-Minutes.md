@@ -309,3 +309,4 @@ Trey: FINISH Profile Customization & Return Diagrams for Sprint 2
 1. Start researching the materials/resources needed for the website.
 2. Will need to have another meeting with _everyone_.
 3. Start web designing through Canva or so (regarding the SRS as well).
+4. Add issues for each role eventually.
