@@ -292,13 +292,13 @@ We discussed the structure of our website and the grading rubric.
 
 ###  **Tasks:**
 
-Ander: Frontend (Python Flask, HTML, Web Design/Logo so far)
+Ander: Frontend (Python Flask, HTML, Web Design, JS so far)
 
 Ehren: Backend (MySQL, Python so far)
 
 Austin: Backend (MySQL, Python so far)
 
-Kennedy: Frontend (Python Flask, HTML, Web Design/Logo so far)
+Kennedy: Frontend (Python Flask, HTML, Web Design, JS so far)
 
 Trey: FINISH Profile Customization & Return Diagrams for Sprint 2
 
@@ -310,3 +310,4 @@ Trey: FINISH Profile Customization & Return Diagrams for Sprint 2
 2. Will need to have another meeting with _everyone_.
 3. Start web designing through Canva or so (regarding the SRS as well).
 4. Add issues for each role eventually.
+5. Group will have to agree on a logo or font for the designers to use.
