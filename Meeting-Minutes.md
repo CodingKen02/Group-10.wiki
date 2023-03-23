@@ -266,3 +266,46 @@ Trey: Profile Customization, Return, (Any Additional Diagrams)
 
 # Meeting 7:
 ## (3/15/2023 - Didn't meet due to break, but agreed to finish our work early after extension was released)
+
+# Meeting 8:
+## (3/22/2023 - Wednesday @5:30PM in Butler Study Lounge)
+
+
+
+### **Brief Summary**
+
+We discussed the structure of our website and the grading rubric.
+
+
+***
+
+
+
+### **Goals for the Meeting**
+
+1. Break down the website into roles for each person.
+2. Figure out how to use CircleCI and Git Clone.
+3. Figure out what certain tools and frameworks we were going to deal with so far.
+
+***
+
+
+###  **Tasks:**
+
+Ander: Frontend (Python Flask, HTML, Web Design/Logo so far)
+
+Ehren: Backend (MySQL, Python so far)
+
+Austin: Backend (MySQL, Python so far)
+
+Kennedy: Frontend (Python Flask, HTML, Web Design/Logo so far)
+
+Trey: FINISH Profile Customization & Return Diagrams for Sprint 2
+
+
+***
+
+### **End of Meetings Notes:**
+1. Start researching the materials/resources needed for the website.
+2. Will need to have another meeting with _everyone_.
+3. Start web designing through Canva or so (regarding the SRS as well).
