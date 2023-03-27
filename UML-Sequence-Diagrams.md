@@ -28,7 +28,9 @@
 
 
 ## Profile Customization:
-Group member did not make the deadline. 
+![Custom Sequence](https://user-images.githubusercontent.com/98359703/227969365-d3c32525-e4f0-477a-b102-86bf031b2222.png)
+
 
 ## Return:
-Group member did not make the deadline. 
+![Return Sequence](https://user-images.githubusercontent.com/98359703/227969393-f6717bf6-07e4-41d7-9686-1010c1737bf2.png)
+
