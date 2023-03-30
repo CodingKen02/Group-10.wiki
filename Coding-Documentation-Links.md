@@ -8,6 +8,7 @@ This wiki page is to help us save any documentation/tutorial links for coding.
 * Development with Flask and MySQL:
 > * https://www.askpython.com/python-modules/flask/flask-mysql-database
 > > * https://stackoverflow.com/questions/44531375/bash-mysql-command-not-found
+> > * https://github.com/Roshanbhuvad/Flask-Web-Application-with-MariaDB-database/blob/master/main.py
 * Development with HTML:
 > * https://www.w3schools.com/html/default.asp
 * Development with CSS:
