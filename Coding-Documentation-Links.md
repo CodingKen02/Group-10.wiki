@@ -7,6 +7,7 @@ This wiki page is to help us save any documentation/tutorial links for coding.
 > > * https://jinja.palletsprojects.com/en/2.10.x/templates/#template-inheritance
 * Development with Flask and MySQL:
 > * https://www.askpython.com/python-modules/flask/flask-mysql-database
+> > * https://stackoverflow.com/questions/44531375/bash-mysql-command-not-found
 * Development with HTML:
 > * https://www.w3schools.com/html/default.asp
 * Development with CSS:
