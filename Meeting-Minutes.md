@@ -292,13 +292,13 @@ We discussed the structure of our website and the grading rubric.
 
 ###  **Tasks:**
 
-Ander: Frontend (Python Flask, HTML, Web Design, JS so far) - Frontend
+Ander: Frontend (Python Flask, HTML/CSS, JS so far)
 
-Ehren: Backend (MySQL, Python so far) - Backend
+Ehren: Backend (MySQL, Python so far)
 
-Austin: Backend (MySQL, Python so far) - Backend
+Austin: Backend (MySQL, Python so far)
 
-Kennedy: Frontend (Python Flask, HTML, Web Design, JS so far) - Frontend
+Kennedy: Frontend (Python Flask, HTML/CSS, Web/Logo Design, JS so far)
 
 Trey: FINISH Profile Customization & Return Diagrams for Sprint 2; then help Backend
 
@@ -310,3 +310,46 @@ Trey: FINISH Profile Customization & Return Diagrams for Sprint 2; then help Bac
 2. Frontend: Start web designing through Canva or so (regarding the SRS as well).
 3. Add issues for each role eventually and starting positions for a nice/steady workflow.
 4. Group will have to agree on a logo or font for the designers to use.
+
+# Meeting 9:
+## (3/29/2023 - Wednesday @5:30PM on Discord Chat)
+
+
+
+### **Brief Summary**
+
+We gave brief updates on what we have done or going to do this week/weekend.
+
+
+***
+
+
+
+### **Goals for the Meeting**
+
+1. Discuss any errors or problems.
+2. Update teammates on what roles you want or will accomplish soon.
+3. Establish a stable Flask/Web application.
+
+***
+
+
+###  **Tasks:**
+
+Ander: Frontend (Python Flask, HTML/CSS, JavaScript)
+
+Ehren: Backend (MySQL, Python)
+
+Austin: Backend (MySQL, Python)
+
+Kennedy: Frontend (Python Flask, HTML/CSS, JavaScript)
+
+Trey: Backend (MySQL, Python)
+
+
+***
+
+### **End of Meetings Notes:**
+1. Finish building the Flask application basics for HTML/CSS, JS, images or functions, and the database.
+2. Start designing the website in code.
+3. Database tables and algorithms will be attempted.
