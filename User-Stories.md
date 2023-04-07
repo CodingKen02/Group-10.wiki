@@ -2,7 +2,8 @@
 
 ## Description: Website allows the user to search for a specific type of shoe.
 
-Scenario: User 1 wants to search through different shoes so they can find the perfect pair for them: User 1 will visit the website that will display the homepage. User 1 will click and enter in the search bar their certain criteria. The page will update and display shoes with similar or specific content related to the search. User 1 can also interact with the search filters, which includes price range/ascending/descending, color, relevance, shoe size, width, free shipping, and seller rating. User 1 will find, compare, and click on the shoe that will take them to the buying page. They can either “Add to Cart” or place item(s) on their “Watchlist” to save for later purchase.
+Scenario: 
+* User 1 wants to search through different shoes so they can find the perfect pair for them: User 1 will visit the website that will display the homepage. User 1 will click and enter in the search bar their certain criteria. The page will update and display shoes with similar or specific content related to the search. User 1 can also interact with the search filters, which includes price range/ascending/descending, color, relevance, shoe size, width, free shipping, and seller rating. User 1 will find, compare, and click on the shoe that will take them to the buying page. They can either “Add to Cart” or place item(s) on their “Watchlist” to save for later purchase.
 
 # User 2: “Buying”
 
