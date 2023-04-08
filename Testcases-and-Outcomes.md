@@ -37,19 +37,19 @@
 > * Outcome: 
 3. Test case: Entering Payment Details
 > * Input: User fills out their payment details on the checkout page.
-> * Expected output: The payment details should be validated and saved for future reference. The user should then see a confirmation page displaying the order details and delivery information.
+> * Expected output: The payment details should be validated. The user should then see a confirmation page if inserted correctly and redirect to third party shipper.
 > * Outcome:
 4. Test case: Purchase History
-> * Input:
-> * Expected output:
+> * Input: User goes to their profile and checks their purchase history.
+> * Expected output: The order should be displayed in the user's purchase history with all the relevant details, including the item name, price, and status.
 > * Outcome:
 5. Test case: Rating System
-> * Input:
-> * Expected output:
+> * Input: User receives their order and rates their purchase.
+> * Expected output: The rating should be recorded and stored in the system, and the seller rating should be updated accordingly. The user should also be able to see the rating they gave in their purchase history.
 > * Outcome:
 6. Test case: Cancel an Order
-> * Input:
-> * Expected output:
+> * Input: User selects "Cancel Order" to cancel transaction and shipping.
+> * Expected output: The user will be refunded fully before shipment.
 > * Outcome:
 
 # Feature: Selling
