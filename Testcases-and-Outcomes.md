@@ -28,86 +28,257 @@
 # Feature: Buying
 
 1. Test case: Add to Cart Functionality
+> * Input:
+> * Expected output:
+> * Outcome:
 2. Test case: Checkout Process
+> * Input:
+> * Expected output:
+> * Outcome:
 3. Test case: Entering Payment Details
+> * Input:
+> * Expected output:
+> * Outcome:
 4. Test case: Purchase History
+> * Input:
+> * Expected output:
+> * Outcome:
 5. Test case: Rating System
+> * Input:
+> * Expected output:
+> * Outcome:
 6. Test case: Cancel an Order
+> * Input:
+> * Expected output:
+> * Outcome:
 
 # Feature: Selling
 
 1. Test Case: Create A Listing
+> * Input:
+> * Expected output:
+> * Outcome:
 2. Test Case: Shoe Listed Correctly for Buyers
+> * Input:
+> * Expected output:
+> * Outcome:
 3. Test Case: List More than One Shoe
+> * Input:
+> * Expected output:
+> * Outcome:
 4. Test Case: Analyze Monetary Data
+> * Input:
+> * Expected output:
+> * Outcome:
 5. Test Case: Remove a Listing
+> * Input:
+> * Expected output:
+> * Outcome:
 6. Test Case: Listed Shoes Displayed on Seller's Profile
+> * Input:
+> * Expected output:
+> * Outcome:
 
 # Feature: Deleting Account
 
 1. Test Case: Delete Account Button Prompt
+> * Input:
+> * Expected output:
+> * Outcome:
 2. Test Case: Enter Correct Password
+> * Input:
+> * Expected output:
+> * Outcome:
 3. Test Case: Enter Incorrect Password
+> * Input:
+> * Expected output:
+> * Outcome:
 4. Test Case: Data Removed from Database
+> * Input:
+> * Expected output:
+> * Outcome:
 5. Test Case: Account is Deleted from Website
+> * Input:
+> * Expected output:
+> * Outcome:
 6. Test Case: Redirect User
+> * Input:
+> * Expected output:
+> * Outcome:
 
 # Feature: Login
 
 1. Test Case: Successful Login
+> * Input:
+> * Expected output:
+> * Outcome:
 2. Test Case: Incorrect Email
+> * Input:
+> * Expected output:
+> * Outcome:
 3. Test Case: Incorrect Password
+> * Input:
+> * Expected output:
+> * Outcome:
 4. Test Case: Case Sensitivity
+> * Input:
+> * Expected output:
+> * Outcome:
 5. Test Case: Forgotten Password
+> * Input:
+> * Expected output:
+> * Outcome:
 6. Test Case: Redirect to Signup
+> * Input:
+> * Expected output:
+> * Outcome:
 
 # Feature: Logout
 
 1. Test Case: Successful Logout
+> * Input:
+> * Expected output:
+> * Outcome:
 2. Test Case: Logout Prompt
-3. Test Case: Session Timeout 
+> * Input:
+> * Expected output:
+> * Outcome:
+3. Test Case: Session Timeout
+> * Input:
+> * Expected output:
+> * Outcome:
 4. Test Case: Logout in Transaction Prompt
+> * Input:
+> * Expected output:
+> * Outcome:
 5. Test Case: Logout in Customization Prompt
+> * Input:
+> * Expected output:
+> * Outcome:
 6. Test Case: Logout While Listing Prompt
+> * Input:
+> * Expected output:
+> * Outcome:
 
 # Feature: Return
 
 1. Test Case: Valid Return
+> * Input:
+> * Expected output:
+> * Outcome:
 2. Test Case: Invalid Return
+> * Input:
+> * Expected output:
+> * Outcome:
 3. Test Case: Late Response
+> * Input:
+> * Expected output:
+> * Outcome:
 4. Test Case: No Response
+> * Input:
+> * Expected output:
+> * Outcome:
 5. Test Case: Exchange
+> * Input:
+> * Expected output:
+> * Outcome:
 
 # Feature: Profile Customization
 
 1. Test Case: Access the Customization Page
+> * Input:
+> * Expected output:
+> * Outcome:
 2. Test Case: Update Their Profile
+> * Input:
+> * Expected output:
+> * Outcome:
 3. Test Case: Upload a Profile Picture
+> * Input:
+> * Expected output:
+> * Outcome:
 4. Test Case: Send Email Messages
+> * Input:
+> * Expected output:
+> * Outcome:
 5. Test Case: View Their Profile Page
+> * Input:
+> * Expected output:
+> * Outcome:
 6. Test Case: View Other Profile Pages
+> * Input:
+> * Expected output:
+> * Outcome:
 
 # Feature: Admin Backlog
 
 1. Test Case: Access the Backlog Page
+> * Input:
+> * Expected output:
+> * Outcome:
 2. Test Case: Accurate Transactions Displayed
+> * Input:
+> * Expected output:
+> * Outcome:
 3. Test Case: Search and Filter Transactions
+> * Input:
+> * Expected output:
+> * Outcome:
 4. Test Case: View Specific Details of Transactions
+> * Input:
+> * Expected output:
+> * Outcome:
 5. Test Case: Take Actions on Transactions
+> * Input:
+> * Expected output:
+> * Outcome:
 
 # Feature: Admin Delete
 
 1. Test Case: Delete Listing Button Redirects
+> * Input:
+> * Expected output:
+> * Outcome:
 2. Test Case: Conformation Prompt: No
+> * Input:
+> * Expected output:
+> * Outcome:
 3. Test Case: Conformation Prompt: Yes
+> * Input:
+> * Expected output:
+> * Outcome:
 4. Test Case: Successful Prompt
+> * Input:
+> * Expected output:
+> * Outcome:
 5. Test Case: Data Removed From Database
+> * Input:
+> * Expected output:
+> * Outcome:
 6. Test Case: Data Removed From Website
+> * Input:
+> * Expected output:
+> * Outcome:
 
 # Feature: Admin Ban
 
 1. Test Case: Ban a User Button Redirects
+> * Input:
+> * Expected output:
+> * Outcome:
 2. Test Case: Conformation Prompt: No
+> * Input:
+> * Expected output:
+> * Outcome:
 3. Test Case: Conformation Prompt: Yes
+> * Input:
+> * Expected output:
+> * Outcome:
 4. Test Case: User Data Moved to Banned List
+> * Input:
+> * Expected output:
+> * Outcome:
 5. Test Case: User Data Banned on Website
+> * Input:
+> * Expected output:
+> * Outcome:
