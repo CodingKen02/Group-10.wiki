@@ -1,8 +1,8 @@
 # Feature: Searching
 
 1. Test case: Search by keyword
-* Input: User enters "Nike Air" in the search bar
-* Expected output: The search results display all shoes that have "Nike Air" in their name or description.
+> * Input: User enters "Nike Air" in the search bar
+> * Expected output: The search results display all shoes that have "Nike Air" in their name or description.
 2. Test case: Filter by price range
 3. Test case: Filter by shoe size
 4. Test case: Filter by shoe brand
