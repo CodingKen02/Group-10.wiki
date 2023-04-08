@@ -28,16 +28,16 @@
 # Feature: Buying
 
 1. Test case: Add to Cart Functionality
-> * Input:
-> * Expected output:
+> * Input: User selects a pair of shoes and clicks on "Add to Cart" button.
+> * Expected output: The selected item should be added to the cart (and the cart icon should display the total number of items in the cart).
 > * Outcome:
 2. Test case: Checkout Process
-> * Input:
-> * Expected output:
-> * Outcome:
+> * Input: User clicks on the cart icon and selects "Checkout."
+> * Expected output: The user should be directed to the checkout page, which should display the selected item(s) with their details, the total price, and the payment details form to be filled out by the user.
+> * Outcome: 
 3. Test case: Entering Payment Details
-> * Input:
-> * Expected output:
+> * Input: User fills out their payment details on the checkout page.
+> * Expected output: The payment details should be validated and saved for future reference. The user should then see a confirmation page displaying the order details and delivery information.
 > * Outcome:
 4. Test case: Purchase History
 > * Input:
@@ -239,11 +239,11 @@
 > * Input:
 > * Expected output:
 > * Outcome:
-2. Test Case: Conformation Prompt: No
+2. Test Case: Confirmation Prompt: No
 > * Input:
 > * Expected output:
 > * Outcome:
-3. Test Case: Conformation Prompt: Yes
+3. Test Case: Confirmation Prompt: Yes
 > * Input:
 > * Expected output:
 > * Outcome:
@@ -266,11 +266,11 @@
 > * Input:
 > * Expected output:
 > * Outcome:
-2. Test Case: Conformation Prompt: No
+2. Test Case: Confirmation Prompt: No
 > * Input:
 > * Expected output:
 > * Outcome:
-3. Test Case: Conformation Prompt: Yes
+3. Test Case: Confirmation Prompt: Yes
 > * Input:
 > * Expected output:
 > * Outcome:
