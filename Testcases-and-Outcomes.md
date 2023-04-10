@@ -1,4 +1,4 @@
-# Feature: Searching (Req 2)
+# Feature: Search (Req 2)
 
 1. Test case: Search by keyword
 > * Input: User enters "Nike Air" in the search bar
@@ -31,27 +31,27 @@
 
 # Feature: Login/Registration (Req 3)
 
-1. Test Case: Successful Login
-> * Input:
-> * Expected output:
+1. Test Case: Successful Registration
+> * Input: The user will enter a valid (username), password, and email address. Click on the registration button.
+> * Expected output: Verify that the user is redirected to the (login) page and their account is created in the database.
 > * Outcome:
-2. Test Case: Incorrect Email
-> * Input:
-> * Expected output:
+2. Test Case: Incorrect Email (Registration/Login)
+> * Input: The user will enter an invalid email address (e.g. missing '@' symbol, no domain name, etc.). 
+> * Expected output: Verify that the user is notified with an error message stating that the email address is invalid and they should enter a valid one.
 > * Outcome:
-3. Test Case: Incorrect Password
-> * Input:
-> * Expected output:
+3. Test Case: Incorrect and Case Sensitive Password (Login)
+> * Input: The user will enter an invalid password.
+> * Expected output: Verify that the user is notified with an error message stating that the password is invalid and they should enter the valid one.
 > * Outcome:
-4. Test Case: Case Sensitivity
-> * Input:
-> * Expected output:
+4. Test Case: Weak Password (Registration)
+> * Input: The user will enter a password that does not meet the minimum password requirements (e.g. less than 8 characters, no special characters, etc.). 
+> * Expected output: Verify that the user is notified with an error message stating that the password is weak and they should choose a stronger one.
 > * Outcome:
 5. Test Case: Forgotten Password
-> * Input:
-> * Expected output:
+> * Input: The user will click on the "forgot password" link on the login page. Enter the email address associated with the account.
+> * Expected output: Verify that a password reset link is sent to the email address. Click on the link and enter a new password. Verify that the password is successfully reset and the user can login with the new password.
 > * Outcome:
-6. Test Case: Redirect to Signup
-> * Input:
-> * Expected output:
+6. Test Case: Successful Login
+> * Input: The user will enter a valid (username), password, and email address. Click on the login button.
+> * Expected output: Verify that the user is redirected to the (home) page and logged in.
 > * Outcome:
