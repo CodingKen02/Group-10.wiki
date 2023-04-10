@@ -1,3 +1,10 @@
+# Feature: Database (Req 1) 
+1. Test case: Search by keyword
+> * Input: User enters "Nike Air" in the search bar
+> * Expected output: The search results display all shoes that have "Nike Air" in their name or description.
+> * Outcome:
+
+
 # Feature: Search (Req 2)
 
 1. Test case: Search by keyword
