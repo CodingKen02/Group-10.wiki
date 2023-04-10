@@ -9,7 +9,7 @@
 > * Input: This user will add a new user with userID, name, email, and password.
 > * Expected output: Verify that the new user has been successfully added to the user database and that it can be retrieved with all its information.
 3. Test case: Financial Database Functionality
-> * The financial database should exist. The user should have a valid payment method associated with their account.
+> * Preconditions: The financial database should exist. The user should have a valid payment method associated with their account.
 > * Input: The user will complete a transaction by buying a shoe and making a payment.
 > * Expected output: Verify that the financial information of the transaction has been successfully added to the financial database, and that the payment has been received and distributed correctly.
 > * Outcome:
