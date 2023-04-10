@@ -1,9 +1,22 @@
 # Feature: Database (Req 1) 
-1. Test case: Search by keyword
-> * Input: User enters "Nike Air" in the search bar
-> * Expected output: The search results display all shoes that have "Nike Air" in their name or description.
+1. Test case: Shoe Database Functionality
+> * Input: The user will add a new shoe with tags, name, price, and description.
+> * Expected output: Verify that the new shoe has been successfully added to the shoe database and that it can be retrieved with all its information. 
 > * Outcome:
-
+2. Test case: User Database Functionality
+> * Input: This user will add a new user with userID, name, email, and password.
+> * Expected output: Verify that the new user has been successfully added to the user database and that it can be retrieved with all its information.
+3. Test case: Financial Database Functionality
+> * Input: The user will complete a transaction by buying a shoe and making a payment.
+> * Expected output: Verify that the financial information of the transaction has been successfully added to the financial database, and that the payment has been received and distributed correctly.
+> * Outcome:
+4. Test case: Shoe Database is Updated
+> * Input: The user will modify the details of an existing shoe in the shoe database.
+> * Expected output: Verify that the updated details of the shoe have been successfully saved in the shoe database, and that they can be retrieved with the new information.
+> * Outcome:
+5. Test case: User Database is Updated
+> * Input: The user will update the email address of an existing user in the user database.
+> * Expected output: Verify that the updated email address of the user has been successfully saved in the user database, and that it can be retrieved with the new information.
 
 # Feature: Search (Req 2)
 
