@@ -75,3 +75,25 @@
 > * Input: The user will enter a valid (username), password, and email address. Click on the login button.
 > * Expected output: Verify that the user is redirected to the (home) page and logged in.
 > * Outcome:
+
+# **OPTIONAL**: Feature: User Account Page (Req 4) 
+1. Test Case: User View Information
+> * Input: Navigate to user account page.
+> * Expected output: The user should be able to view their cart items, order history, account details, and preferences.
+> * Outcome:
+2. Test Case: Admin View Log
+> * Input: Navigate to admin user account page.
+> * Expected output: The admin user should be able to view the backlog and remove items from the store if necessary.
+> * Outcome:
+3. Test Case: Update User Account
+> * Input: Click on the "edit account details" button and make changes to the user's name, email address, or password.
+> * Expected output: The user's account details should be updated in the database and reflected on their account page.
+> * Outcome:
+4. Test Case: Add Items to Cart
+> * Input: Click on the "add to cart" button for an item and navigate to the user's cart page.
+> * Expected output: The item should be added to the user's cart and reflected on their cart page.
+> * Outcome:
+5. Test Case: View Order History
+> * Input: Navigate to user account page and click on the "order history" button.
+> * Expected output: The user should be able to view a list of their previous orders and click on an order to view its details, such as order date, items purchased, and order total.
+> * Outcome:
