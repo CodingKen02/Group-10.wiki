@@ -100,10 +100,10 @@
 > * Input: Navigate to user account page.
 > * Expected output: The user should be able to view their cart items, order history, account details, and preferences.
 > * Outcome:
-2. Test Case: Admin View Log
-> * Preconditions: The admin user should have a valid account in the user database with admin privileges.
-> * Input: Navigate to admin user account page.
-> * Expected output: The admin user should be able to view the backlog and remove items from the store if necessary.
+2. Test Case: Delete Account
+> * Preconditions: User is logged in and has a user account.
+> * Inputs: Navigate to the "Account Settings" page. Click on the "Delete Account" button. Verify that a confirmation message appears asking the user to confirm that they want to delete their account. Enter valid password. Click on the "Confirm" button to delete the account. Verify that the user is logged out and redirected to the home page.
+> * Expected Result: User's account should be deleted and they should be logged out of the website.
 > * Outcome:
 3. Test Case: Update User Account
 > * Preconditions: The user should have a valid account in the user database.
