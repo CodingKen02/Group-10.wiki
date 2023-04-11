@@ -94,7 +94,7 @@
 > * Expected output: Verify that the user is redirected to the (home) page and logged in.
 > * Outcome:
 
-# **OPTIONAL**: Feature: User Account Page (Req 4) 
+# Feature: User Account Page (Req 4) 
 1. Test Case: User View Information
 > * Preconditions: The user should have a valid account in the user database.
 > * Input: Navigate to user account page.
