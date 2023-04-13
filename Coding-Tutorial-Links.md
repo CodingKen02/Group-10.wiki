@@ -1,4 +1,7 @@
 This wiki page is to help us save any documentation/tutorial links for coding.
+# Ander:
+* Flask User Authorization:
+> * https://www.askpython.com/python-modules/flask/flask-user-authentication
 
 # Frontend (Kennedy): 
 * Development with Flask:
