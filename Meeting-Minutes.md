@@ -353,3 +353,48 @@ Trey: Backend (MySQL, Python)
 1. Finish building the Flask application basics for HTML/CSS, JS, images or functions, and the database.
 2. Start designing the website in code.
 3. Database tables and algorithms will be attempted.
+
+# Meeting Week:
+## (4/9-16/2023 - Butler Lounge, Discord Chat & Call)
+
+
+
+### **Brief Summary**
+
+We gave updates and set up tasks for each other depending on the state of our website.
+
+
+***
+
+
+
+### **Goals for the Meeting**
+
+1. Discuss any errors or problems.
+2. Update teammates on what roles you want or will accomplish soon.
+3. Establish a nice design of the website.
+4. Make sure functions work according to the SRS.
+
+***
+
+
+###  **Tasks:**
+
+Ander: Circle CI, pytest files, login/register/logout, proof-editing, databases
+
+Ehren: Databases, user account page functions, test plan doc, helping ander with testing/test cases
+
+Austin: Listings, Payment, Cart (all of the correlating functions with them)
+
+Kennedy: CSS (coding the website design), HTML forms and links, test plan doc, deployment, acceptance criteria, test cases, other github requirements
+
+Trey: Test Plan document
+
+
+***
+
+### **End of Meetings Notes:**
+1. Just make sure the website can function and is presentable.
+2. Finish test cases/document/pytests files etc.
+3. Try to deploy and do demo video for submission as well. 
+4. Get extra github requirements done.
