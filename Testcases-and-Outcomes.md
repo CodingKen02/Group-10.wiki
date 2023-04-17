@@ -23,7 +23,7 @@
 > * Input: The user will update the email address of an existing user in the user database.
 > * Expected output: Verify that the updated email address of the user has been successfully saved in the user database, and that it can be retrieved with the new information.
 
-# OPTED Feature: Search (Req 2) 
+# OPTED OUT Feature: Search (Req 2) 
 
 _1. Test case: Search by keyword_
 _> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
