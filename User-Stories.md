@@ -6,19 +6,18 @@
 * User 1 wants to search through different shoes so they can find the perfect pair for them: User 1 will visit the website that will display the homepage. User 1 will click and enter in the search bar their certain criteria. The page will update and display shoes with similar or specific content related to the search. User 1 can also interact with the search filters, which includes price range/ascending/descending, color, relevance, shoe size, width, free shipping, and seller rating. User 1 will find, compare, and click on the shoe that will take them to the buying page. They can either “Add to Cart” or place item(s) on their “Watchlist” to save for later purchase.
 
 ### Task Breakdown:
-1. Visit the website and display the homepage.
+1. Visit the website and display the listings page.
 2. Click and enter search criteria in the search bar.
 3. Update the page and display shoes with similar or specific content.
 4. Interact with search filters to refine results by price range, color, relevance, shoe size, width, free shipping, and seller rating.
-5. Find, compare, and click on the shoe to visit the buying page.
-6. Add the selected item(s) to the cart or watchlist for later purchase.
+5. Find and compare shoes.
+6. Add the selected item(s) to the cart for later purchase.
 
 ### Acceptance Criteria/Testing:
 1. The website has a search bar where users can enter specific criteria for the type of shoes they are looking for.
 2. Upon entering search criteria, the website displays shoes that match or closely match the criteria.
 3. The search results can be filtered by price range, color, relevance, shoe size, width, free shipping, and seller rating.
-4. The user can click on a shoe from the search results to view more details about the shoe.
-5. The user can add the shoe to their cart or watchlist for later purchase.
+4. The user can add the shoe to their cart for later purchase.
 
 # User 2: “Buying”
 
@@ -33,10 +32,10 @@
 3. Verify the order in the purchase history section and fill out the rating form.
 
 ### Acceptance Criteria/Testing:
-1. The user can add a shoe to their cart from the search results page or the shoe details page.
+1. The user can add a shoe to their cart from the search results, home, or shoes listing page.
 2. The user can view their cart and proceed to checkout.
-3. The checkout page allows the user to enter their information and set shipping alerts.
-4. After submitting the order, the user can view their purchase history and rate the shoe.
+3. The checkout page allows the user to enter their payment and shipping information.
+4. After submitting the order, the user can view their purchase history and rate the purchase.
 
 # User 3: “Selling” 
 
@@ -58,7 +57,7 @@
 
 # User 4: “Deleting Account”
 
-## Description: Website will allow users to delete their sneakerheadz account.
+## Description: Website will allow users to delete their SneakerHeadz account.
 
 ### Scenario: 
 * User 4 has used the service for a few months now, but would like to no longer use the service. User 4 navigates to their account page and selects “delete account.” The user is prompted to enter their password, and the account is successfully deleted and removed from the corresponding databases.
@@ -71,7 +70,7 @@
 ### Acceptance Criteria/Testing:
 1. The user can navigate to their account page and select "delete account."
 2. The user is prompted to enter their password to confirm the deletion.
-3. After confirmation, the user's account is successfully deleted and removed from the 4. corresponding databases.
+3. After confirmation, the user's account is successfully deleted and removed from the corresponding databases.
 
 # User 5: “Login” 
 
@@ -82,7 +81,7 @@
 
 ### Task Breakdown:
 1. Navigate to the login page.
-2. Enter the correct username and password in the corresponding fields.
+2. Enter the correct email and password in the corresponding fields.
 3. Click "login" and verify successful login.
 4. Provide guidance if the user enters incorrect information, such as signing up with email, username, and password in text fields or submitting a forgotten information form.
 
