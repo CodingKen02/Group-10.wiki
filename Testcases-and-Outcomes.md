@@ -23,43 +23,43 @@
 > * Input: The user will update the email address of an existing user in the user database.
 > * Expected output: Verify that the updated email address of the user has been successfully saved in the user database, and that it can be retrieved with the new information.
 
-# Feature: Search (Req 2)
+# OPTED Feature: Search (Req 2) 
 
-1. Test case: Search by keyword
-> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
-> * Input: User enters "Nike Air" in the search bar
-> * Expected output: The search results display all shoes that have "Nike Air" in their name or description.
-> * Outcome:
-2. Test case: Filter by price range
-> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
-> * Input: User selects a price range "low to high" or of $100-$150
-> * Expected output: The search results display all shoes that fall within that price range or ascends.
-> * Outcome:
-3. Test case: Filter by shoe size
-> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
-> * Input: User selects a shoe size of 9.5
-> * Expected output: The search results display all shoes that are available in size 9.5.
-> * Outcome:
-4. Test case: Filter by shoe brand 
-> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
-> * Input: User selects a shoe brand "Nike"
-> * Expected output: The search results display all shoes that are made by Nike.
-> * Outcome:
-5. Test case: View shoe details when clicked
-> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
-> * Input: User clicks on shoe
-> * Expected: The website will redirect the user to the shoe's page.
-> * Outcome:
-6. Test case: Filter by shoe color
-> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
-> * Input: User selects the color red
-> * Expected output: The search results display all shoes that are red.
-> * Outcome:
-7. Test case: Search for Non-existing Item
-> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
-> * Input: User searches or filters for a non-existing item
-> * Expected output: The search results display an error message, "no matching items found."
-> * Outcome:
+_1. Test case: Search by keyword_
+_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
+_> * Input: User enters "Nike Air" in the search bar_
+_> * Expected output: The search results display all shoes that have "Nike Air" in their name or description._
+_> * Outcome:_
+_2. Test case: Filter by price range_
+_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
+_> * Input: User selects a price range "low to high" or of 00-50_
+_> * Expected output: The search results display all shoes that fall within that price range or ascends._
+_> * Outcome:_
+_3. Test case: Filter by shoe size_
+_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
+_> * Input: User selects a shoe size of 9.5_
+_> * Expected output: The search results display all shoes that are available in size 9.5._
+_> * Outcome:_
+_4. Test case: Filter by shoe brand _
+_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
+_> * Input: User selects a shoe brand "Nike"_
+_> * Expected output: The search results display all shoes that are made by Nike._
+_> * Outcome:_
+_5. Test case: View shoe details when clicked_
+_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
+_> * Input: User clicks on shoe_
+_> * Expected: The website will redirect the user to the shoe's page._
+_> * Outcome:_
+_6. Test case: Filter by shoe color_
+_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
+_> * Input: User selects the color red_
+_> * Expected output: The search results display all shoes that are red._
+_> * Outcome:_
+_7. Test case: Search for Non-existing Item_
+_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
+_> * Input: User searches or filters for a non-existing item_
+_> * Expected output: The search results display an error message, "no matching items found."_
+_> * Outcome:_
 
 # Feature: Login/Registration (Req 3)
 
