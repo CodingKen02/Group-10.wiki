@@ -79,46 +79,46 @@ _> * Outcome: Not Implemented yet
 > * Preconditions: The user should have a valid account in the user database.
 > * Input: The user will enter an invalid password.
 > * Expected output: Verify that the user is notified with an error message stating that the password is invalid and they should enter the valid one.
-> * Outcome: 
+> * Outcome: User is properly notified
 4. Test Case: Weak Password (Registration)
 > * Preconditions: The user database should exist.
 > * Input: The user will enter a password that does not meet the minimum password requirements (e.g. less than 8 characters, no special characters, etc.). 
 > * Expected output: Verify that the user is notified with an error message stating that the password is weak and they should choose a stronger one.
-> * Outcome:
+> * Outcome: User is properly notified
 5. Test Case: Forgotten Password
 > * Preconditions: The user should have a valid account in the user database and a valid email address associated with the account.
 > * Input: The user will click on the "forgot password" link on the login page. Enter the email address associated with the account.
 > * Expected output: Verify that a password reset link is sent to the email address. Click on the link and enter a new password. Verify that the password is successfully reset and the user can login with the new password.
-> * Outcome:
+> * Outcome: User is able to reset their password.
 6. Test Case: Successful Login
 > * Preconditions: The user should have a valid account in the user database.
 > * Input: The user will enter a valid (username), password, and email address. Click on the login button.
 > * Expected output: Verify that the user is redirected to the (home) page and logged in.
-> * Outcome:
+> * Outcome: User is logged in, and the website reflects this with the greeting message located at the top right.
 
 # Feature: User Account Page (Req 4) 
 1. Test Case: User View Information
 > * Preconditions: The user should have a valid account in the user database.
 > * Input: Navigate to user account page.
 > * Expected output: The user should be able to view their cart items, order history, account details, and preferences.
-> * Outcome:
+> * Outcome: User is able to access their account page
 2. Test Case: Delete Account
 > * Preconditions: User is logged in and has a user account.
 > * Inputs: Navigate to the "Account Settings" page. Click on the "Delete Account" button. Verify that a confirmation message appears asking the user to confirm that they want to delete their account. Enter valid password. Click on the "Confirm" button to delete the account. Verify that the user is logged out and redirected to the home page.
 > * Expected Result: User's account should be deleted and they should be logged out of the website.
-> * Outcome:
+> * Outcome: User's account is deleted and they are sent back to the home page.
 3. Test Case: Update User Account
 > * Preconditions: The user should have a valid account in the user database.
 > * Input: Click on the "edit account details" button and make changes to the user's name, email address, or password.
 > * Expected output: The user's account details should be updated in the database and reflected on their account page.
-> * Outcome:
+> * Outcome: User's details are properly updated.
 4. Test Case: Add Items to Cart
 > * Preconditions: The shoe database should exist. The user should have a valid account in the user database.
 > * Input: Click on the "add to cart" button for an item and navigate to the user's cart page.
 > * Expected output: The item should be added to the user's cart and reflected on their cart page.
-> * Outcome:
+> * Outcome: User's cart page is updated.
 5. Test Case: View Order History
 > * Preconditions: The user should have a valid account in the user database, and they should have at least one order in their order history.
 > * Input: Navigate to user account page and click on the "order history" button.
 > * Expected output: The user should be able to view a list of their previous orders and click on an order to view its details, such as order date, items purchased, and order total.
-> * Outcome:
+> * Outcome: User can view their order history.
