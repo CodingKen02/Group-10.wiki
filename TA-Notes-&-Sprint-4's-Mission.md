@@ -9,4 +9,5 @@
 * Needs appropriate messages and redirections/links after payment purchased
 * Needs appropriate add to cart feature
 * Needs the subpages functions of the user account page to work
+* HTML/CSS for everything added or needed
 * _Anything else considering our SRS document..._
