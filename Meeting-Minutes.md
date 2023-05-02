@@ -398,3 +398,47 @@ Trey: Test Plan document
 2. Finish test cases/document/pytests files etc.
 3. Try to deploy and do demo video for submission as well. 
 4. Get extra github requirements done.
+
+# Meeting Week:
+## (4/19-5/3/2023 - Class/Lab, Discord Chat)
+
+
+
+### **Brief Summary**
+
+We gave updates and set up tasks for each other depending on the state of our website and the finals.
+
+
+***
+
+
+
+### **Goals for the Meeting**
+
+1. Discuss days willing to dedicate to project.
+2. Update teammates on what roles you want or will accomplish soon.
+3. Make sure functions work according to the SRS.
+
+***
+
+
+###  **Tasks:**
+
+Ander: Circle CI/Test files, Admin functions, Project Release Document
+
+Ehren: Circle CI/Test files, User Account Functions, Project Release Document
+
+Austin: Payment (fix error), Cart Feature (and all of the correlated buying functions), Project Release Document
+
+Kennedy: Selling Functions (make a listing), Search Function, CSS (coding the website design), HTML forms and links, Project Release Document, deployment, Test Cases, other github requirements
+
+Trey: Project Release Document, optional: update search function for more search fields...
+
+
+***
+
+### **End of Meetings Notes:**
+1. Just make sure the website can function (all functions) and is presentable.
+2. Finish pytests files.
+3. Try to deploy and do demo video for submission as well. 
+4. Finish Project Release Doc.
