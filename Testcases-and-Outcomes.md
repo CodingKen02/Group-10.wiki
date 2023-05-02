@@ -31,27 +31,27 @@
 > * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
 > * Input: User enters "Nike" in the search bar.
 > * Expected output: The search results display all shoes that have "Nike" as their brand name.
-> * **Outcome:**
+> * Outcome: Only Nike shoes appear.
 2. Test case: Search by character(s)
 > * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
 > * Input: User enters "ad" in the search bar.
 > * Expected output: The search results display all shoes that have "ad" in their brand name.
-> * **Outcome:**
+> * Outcome: Only shoes appear with "ad" in the brand name.
 3. Test case: Search non-existing shoe brand
 > * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
 > * Input: User enters "Gigabyte" in the search bar.
 > * Expected output: The search results display message "No matching items found."
-> * **Outcome:**
+> * Outcome: Message appears.
 4. Test case: Search shoe type in search bar
 > * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
 > * Input: User enters "Jordans" in the search bar.
 > * Expected output: The search results display message "No matching items found."
-> * **Outcome:**
+> * Outcome: Message appears.
 5. Test case: Press search button for all shoes
 > * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
 > * Input: User presses the search button.
 > * Expected output: The search results display all shoes.
-> * **Outcome:**
+> * Outcome: All shoes appear.
 
 # Feature: Login/Registration (Req 3)
 
