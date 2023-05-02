@@ -439,6 +439,6 @@ Trey: Project Release Document, optional: update search function for more search
 
 ### **End of Meetings Notes:**
 1. Just make sure the website can function (all functions) and is presentable.
-2. Finish pytests files.
+2. Finish pytests files and take a screenshot of CircleCI.
 3. Try to deploy and do demo video for submission as well. 
 4. Finish Project Release Doc.
