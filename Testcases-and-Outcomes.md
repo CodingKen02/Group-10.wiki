@@ -25,43 +25,33 @@
 > * Expected output: Verify that the updated email address of the user has been successfully saved in the user database, and that it can be retrieved with the new information.
 > * Outcome: User email is verified when successfully added in the database.
 
-# OPTED OUT Feature: Search (Req 2) 
+# Feature: Search (Req 2) 
 
-_1. Test case: Search by keyword_
-_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
-_> * Input: User enters "Nike Air" in the search bar_
-_> * Expected output: The search results display all shoes that have "Nike Air" in their name or description._
-_> * Outcome: Not Implemented yet
-_2. Test case: Filter by price range_
-_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
-_> * Input: User selects a price range "low to high" or of 00-50_
-_> * Expected output: The search results display all shoes that fall within that price range or ascends._
-_> * Outcome: Not Implemented yet
-_3. Test case: Filter by shoe size_
-_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
-_> * Input: User selects a shoe size of 9.5_
-_> * Expected output: The search results display all shoes that are available in size 9.5._
-_> * Outcome: Not Implemented yet
-_4. Test case: Filter by shoe brand _
-_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
-_> * Input: User selects a shoe brand "Nike"_
-_> * Expected output: The search results display all shoes that are made by Nike._
-_> * Outcome: Not Implemented yet
-_5. Test case: View shoe details when clicked_
-_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
-_> * Input: User clicks on shoe_
-_> * Expected: The website will redirect the user to the shoe's page._
-_> * Outcome: Not implemented yet
-_6. Test case: Filter by shoe color_
-_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
-_> * Input: User selects the color red_
-_> * Expected output: The search results display all shoes that are red._
-_> * Outcome: Not Implemented yet
-_7. Test case: Search for Non-existing Item_
-_> * Preconditions: The shoe database should exist, and it should have at least one shoe already added._
-_> * Input: User searches or filters for a non-existing item_
-_> * Expected output: The search results display an error message, "no matching items found."_
-_> * Outcome: Not Implemented yet
+1. Test case: Search by keyword
+> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
+> * Input: User enters "Nike" in the search bar.
+> * Expected output: The search results display all shoes that have "Nike" as their brand name.
+**> * Outcome:**
+2. Test case: Search by character(s)
+> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
+> * Input: User enters "ad" in the search bar.
+> * Expected output: The search results display all shoes that have "ad" in their brand name.
+**> * Outcome:**
+3. Test case: Search non-existing shoe brand
+> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
+> * Input: User enters "Gigabyte" in the search bar.
+> * Expected output: The search results display message "No matching items found."
+**> * Outcome:**
+4. Test case: Search shoe type in search bar
+> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
+> * Input: User enters "Jordans" in the search bar.
+> * Expected output: The search results display message "No matching items found."
+**> * Outcome:**
+5. Test case: Press search button for all shoes
+> * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
+> * Input: User presses the search button.
+> * Expected output: The search results display all shoes.
+**> * Outcome:**
 
 # Feature: Login/Registration (Req 3)
 
