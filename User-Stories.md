@@ -174,7 +174,7 @@
 
 # User 11: “Admin Ban” 
 
-## Description: Admission will be able to ban users who violate the rules of the website.
+## Description: Admins will be able to ban users who violate the rules of the website.
 
 ### Scenario: 
 * User 11 is an admin for the website and has found a user that is abusing the selling feature by trying to scam other users. User 11 navigates to User 11’s profile, and selects the “Admin” button. User 11 then selects “Ban a User,” and then types in the offending user’s UserID. User 11 then confirms the UserID after being prompted via the website.
