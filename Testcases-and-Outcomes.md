@@ -14,16 +14,16 @@
 > * Input: The user will complete a transaction by buying a shoe and making a payment.
 > * Expected output: Verify that the financial information of the transaction has been successfully added to the financial database, and that the payment has been received and distributed correctly.
 > * Outcome: Transaction is verified when successfully added to the database.
-4. Test case: Shoe Database is Updated
+4. Test case: User Logs in Database
 > * Preconditions: The shoe database should exist, and it should have at least one shoe already added.
-> * Input: The user will modify the details of an existing shoe in the shoe database.
-> * Expected output: Verify that the updated details of the shoe have been successfully saved in the shoe database, and that they can be retrieved with the new information.
-> * Outcome: Shoe details verified when successfully added to the database. 
-5. Test case: User Database is Updated
+> * Input: The user will log in with their registered credentials.
+> * Expected output: Verify that the user is logged in when redirect to home page.
+> * Outcome: The logged in user is redirected to home page.
+5. Test case: User Logs Out of Database.
 > * Preconditions: The user database should exist, and it should have at least one user already added.
-> * Input: The user will update the email address of an existing user in the user database.
-> * Expected output: Verify that the updated email address of the user has been successfully saved in the user database, and that it can be retrieved with the new information.
-> * Outcome: User email is verified when successfully added in the database.
+> * Input: The user will press the logout button.
+> * Expected output: Verify that the user has logged out and redirected to the home page.
+> * Outcome: The logged-out user is redirect to the home page and out of stored account.
 
 # Feature: Search (Req 2) 
 
