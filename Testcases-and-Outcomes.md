@@ -70,17 +70,12 @@
 > * Input: The user will enter an invalid password.
 > * Expected output: Verify that the user is notified with an error message stating that the password is invalid and they should enter the valid one.
 > * Outcome: User is properly notified
-4. Test Case: Weak Password (Registration)
+4. Test Case: Reverse Login
 > * Preconditions: The user database should exist.
-> * Input: The user will enter a password that does not meet the minimum password requirements (e.g. less than 8 characters, no special characters, etc.). 
-> * Expected output: Verify that the user is notified with an error message stating that the password is weak and they should choose a stronger one.
-> * Outcome: User is properly notified
-5. Test Case: Forgotten Password
-> * Preconditions: The user should have a valid account in the user database and a valid email address associated with the account.
-> * Input: The user will click on the "forgot password" link on the login page. Enter the email address associated with the account.
-> * Expected output: Verify that a password reset link is sent to the email address. Click on the link and enter a new password. Verify that the password is successfully reset and the user can login with the new password.
-> * Outcome: User is able to reset their password.
-6. Test Case: Successful Login
+> * Input: The user will enter their password in the email field and the email address in the password field.
+> * Expected output: Verify that the user is redirected to the login as those data attempts are not correct. Also notified that the email field needs an @ symbol.
+> * Outcome: User is properly redirected and notified.
+5. Test Case: Successful Login
 > * Preconditions: The user should have a valid account in the user database.
 > * Input: The user will enter a valid (username), password, and email address. Click on the login button.
 > * Expected output: Verify that the user is redirected to the (home) page and logged in.
